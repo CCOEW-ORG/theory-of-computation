@@ -106,6 +106,21 @@ q_even --1→ q_odd --1→ q_even --0→ q_even
 ```
 Final state `q_even ∈ F` → **accepted** (two 1s, an even count).
 
+**Try it yourself:** type a string, then use **Step** to follow the machine one symbol at a time.
+
+<div class="dfa-sim" data-dfa='{
+  "title": "Even number of 1s",
+  "alphabet": ["0", "1"],
+  "states": { "q_even": {"x": 60, "y": 90}, "q_odd": {"x": 260, "y": 90} },
+  "start": "q_even",
+  "accept": ["q_even"],
+  "delta": {
+    "q_even": {"0": "q_even", "1": "q_odd"},
+    "q_odd":  {"0": "q_odd",  "1": "q_even"}
+  },
+  "examples": ["1101", "110", "", "0000", "111111"]
+}'></div>
+
 ---
 
 ## Worked Example 2: Strings Starting with 'a' and Ending with 'b'
@@ -126,6 +141,24 @@ Transition table:
 | `q₁` | `q₁` | `q₂` |
 | \* `q₂` | `q₁` | `q₂` |
 | `q_dead` | `q_dead` | `q_dead` |
+
+<div class="dfa-sim" data-dfa='{
+  "title": "Starts with a, ends with b",
+  "alphabet": ["a", "b"],
+  "states": {
+    "q_0": {"x": 60, "y": 90}, "q_1": {"x": 210, "y": 90},
+    "q_2": {"x": 360, "y": 90}, "q_dead": {"x": 60, "y": 230, "loop": "down"}
+  },
+  "start": "q_0",
+  "accept": ["q_2"],
+  "delta": {
+    "q_0":    {"a": "q_1",    "b": "q_dead"},
+    "q_1":    {"a": "q_1",    "b": "q_2"},
+    "q_2":    {"a": "q_1",    "b": "q_2"},
+    "q_dead": {"a": "q_dead", "b": "q_dead"}
+  },
+  "examples": ["abab", "aba", "ba", "ab", "a"]
+}'></div>
 
 !!! note "Dead (Trap) States"
     A **dead state** (also called a **trap state**) is a non-accepting state with transitions only to itself. Once the machine enters a dead state, it can never reach an accept state. Every complete DFA must be *total* — `δ` must be defined for every `(state, symbol)` pair — so dead states are often needed to handle "impossible" inputs.

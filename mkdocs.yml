@@ -1,13 +1,13 @@
 site_name: Theory of Computation
-site_url: https://ccoew-org.github.io/ToC/
+site_url: https://ccoew-org.github.io/theory-of-computation/
 site_author: Sourav Kulkarni
 site_description: >-
   Course notes for Theory of Computation (23PCCE401), CCEW Pune.
   Covers Formal Languages, Finite Automata, Regular Expressions,
   Context-Free Grammars, Pushdown Automata, and Turing Machines.
 
-repo_name: ccoew-org/ToC
-repo_url: https://github.com/ccoew-org/ToC
+repo_name: CCOEW-ORG/theory-of-computation
+repo_url: https://github.com/CCOEW-ORG/theory-of-computation
 
 theme:
   name: readthedocs
@@ -61,3 +61,4 @@ markdown_extensions:
 
 extra_javascript:
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+  - javascripts/dfa-sim.js
