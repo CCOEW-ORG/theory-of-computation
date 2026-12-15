@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="author" content="Sourav Kulkarni" /><link rel="canonical" href="https://ccoew-org.github.io/ToC/unit1/dfa/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="author" content="Sourav Kulkarni" /><link rel="canonical" href="https://ccoew-org.github.io/theory-of-computation/unit1/dfa/" />
       <link rel="shortcut icon" href="../../img/favicon.ico" />
     <title>Deterministic Finite Automata (DFA) - Theory of Computation</title>
     <link rel="stylesheet" href="../../css/theme.css" />
@@ -15,7 +15,7 @@
         // Current page data
         var mkdocs_page_name = "Deterministic Finite Automata (DFA)";
         var mkdocs_page_input_path = "unit1/dfa.md";
-        var mkdocs_page_url = "/ToC/unit1/dfa/";
+        var mkdocs_page_url = "/theory-of-computation/unit1/dfa/";
       </script>
     
     <!--[if lt IE 9]>
@@ -137,7 +137,7 @@
           <li class="breadcrumb-item">Unit 1 — Formal Languages & Finite Automata</li>
       <li class="breadcrumb-item active">Deterministic Finite Automata (DFA)</li>
     <li class="wy-breadcrumbs-aside">
-          <a href="https://github.com/ccoew-org/ToC/edit/master/docs/unit1/dfa.md">Edit on ccoew-org/ToC</a>
+          <a href="https://github.com/CCOEW-ORG/theory-of-computation/edit/master/docs/unit1/dfa.md">Edit on CCOEW-ORG/theory-of-computation</a>
     </li>
   </ul>
   <hr/>
@@ -255,6 +255,20 @@ F = {q_even}
 <pre><code>q_even --1→ q_odd --1→ q_even --0→ q_even
 </code></pre>
 <p>Final state <code>q_even ∈ F</code> → <strong>accepted</strong> (two 1s, an even count).</p>
+<p><strong>Try it yourself:</strong> type a string, then use <strong>Step</strong> to follow the machine one symbol at a time.</p>
+<div class="dfa-sim" data-dfa='{
+  "title": "Even number of 1s",
+  "alphabet": ["0", "1"],
+  "states": { "q_even": {"x": 60, "y": 90}, "q_odd": {"x": 260, "y": 90} },
+  "start": "q_even",
+  "accept": ["q_even"],
+  "delta": {
+    "q_even": {"0": "q_even", "1": "q_odd"},
+    "q_odd":  {"0": "q_odd",  "1": "q_even"}
+  },
+  "examples": ["1101", "110", "", "0000", "111111"]
+}'></div>
+
 <hr />
 <h2 id="worked-example-2-strings-starting-with-a-and-ending-with-b">Worked Example 2: Strings Starting with 'a' and Ending with 'b'<a class="headerlink" href="#worked-example-2-strings-starting-with-a-and-ending-with-b" title="Permanent link">&para;</a></h2>
 <p><strong>Language:</strong> <code>L = { w ∈ {a,b}* | w starts with 'a' and ends with 'b' }</code></p>
@@ -295,6 +309,24 @@ F = {q_even}
 </tr>
 </tbody>
 </table>
+<div class="dfa-sim" data-dfa='{
+  "title": "Starts with a, ends with b",
+  "alphabet": ["a", "b"],
+  "states": {
+    "q_0": {"x": 60, "y": 90}, "q_1": {"x": 210, "y": 90},
+    "q_2": {"x": 360, "y": 90}, "q_dead": {"x": 60, "y": 230, "loop": "down"}
+  },
+  "start": "q_0",
+  "accept": ["q_2"],
+  "delta": {
+    "q_0":    {"a": "q_1",    "b": "q_dead"},
+    "q_1":    {"a": "q_1",    "b": "q_2"},
+    "q_2":    {"a": "q_1",    "b": "q_2"},
+    "q_dead": {"a": "q_dead", "b": "q_dead"}
+  },
+  "examples": ["abab", "aba", "ba", "ab", "a"]
+}'></div>
+
 <div class="admonition note">
 <p class="admonition-title">Dead (Trap) States</p>
 <p>A <strong>dead state</strong> (also called a <strong>trap state</strong>) is a non-accepting state with transitions only to itself. Once the machine enters a dead state, it can never reach an accept state. Every complete DFA must be <em>total</em> — <code>δ</code> must be defined for every <code>(state, symbol)</code> pair — so dead states are often needed to handle "impossible" inputs.</p>
@@ -354,7 +386,7 @@ F = {q_even}
   <span class="rst-current-version" data-toggle="rst-current-version">
     
         <span>
-          <a href="https://github.com/ccoew-org/ToC" class="fa fa-code-fork" style="color: #fcfcfc"> ccoew-org/ToC</a>
+          <a href="https://github.com/CCOEW-ORG/theory-of-computation" class="fa fa-code-fork" style="color: #fcfcfc"> CCOEW-ORG/theory-of-computation</a>
         </span>
     
     
@@ -370,6 +402,7 @@ F = {q_even}
     <script src="../../js/theme_extra.js"></script>
     <script src="../../js/theme.js"></script>
       <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      <script src="../../javascripts/dfa-sim.js"></script>
       <script src="../../search/main.js"></script>
     <script>
         jQuery(function () {

@@ -1,0 +1,54 @@
+/* ---------- DFA simulator widget (docs/javascripts/dfa-sim.js) ---------- */
+.dfa-sim {
+  --dfa-ink: #2b2b2b;
+  --dfa-muted: #8a8a8a;
+  --dfa-on: #2980b9;
+  --dfa-on-bg: #e3f0fa;
+  --dfa-ok: #1e8449;
+  --dfa-bad: #b03a2e;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  padding: 14px 16px;
+  margin: 1.2em 0 1.6em;
+  background: #fcfcfc;
+}
+.dfa-sim__title { font-weight: 700; margin-bottom: 6px; }
+.dfa-sim__svg { display: block; width: 100%; height: auto; margin: 0 auto; font-family: inherit; }
+
+.dfa-sim__state circle { fill: #fff; stroke: var(--dfa-ink); stroke-width: 1.6; transition: fill .2s, stroke .2s; }
+.dfa-sim__state text { font-size: 15px; fill: var(--dfa-ink); }
+.dfa-sim__state--on circle { fill: var(--dfa-on-bg); stroke: var(--dfa-on); stroke-width: 2.4; }
+
+.dfa-sim__edge-path { fill: none; stroke: var(--dfa-muted); stroke-width: 1.4; }
+.dfa-sim__edge-label { font-size: 13px; fill: var(--dfa-ink); }
+.dfa-sim__edge--on .dfa-sim__edge-path { stroke: var(--dfa-on); stroke-width: 2.4; }
+.dfa-sim__edge--on .dfa-sim__edge-label { fill: var(--dfa-on); font-weight: 700; }
+.dfa-sim__arrowhead { fill: var(--dfa-muted); }
+.dfa-sim__arrowhead--on { fill: var(--dfa-on); }
+
+.dfa-sim__controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+.dfa-sim__controls input { font-family: monospace; font-size: 15px; padding: 4px 8px; width: 12em; margin-left: 4px; }
+.dfa-sim button {
+  font: inherit; font-size: 14px; padding: 4px 12px; cursor: pointer;
+  border: 1px solid #bbb; border-radius: 4px; background: #fff;
+}
+.dfa-sim button:hover:not(:disabled) { border-color: var(--dfa-on); color: var(--dfa-on); }
+.dfa-sim button:disabled { opacity: .45; cursor: default; }
+
+.dfa-sim__examples { margin-top: 8px; font-size: 14px; color: var(--dfa-muted); }
+.dfa-sim__chip { font-family: monospace !important; padding: 1px 8px !important; margin: 0 4px 4px 0; }
+
+.dfa-sim__tape { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 12px; }
+.dfa-sim__cell {
+  font-family: monospace; font-size: 16px; min-width: 1.8em; text-align: center;
+  padding: 3px 0; border: 1px solid #ccc; border-radius: 3px; background: #fff;
+}
+.dfa-sim__cell--read { color: var(--dfa-muted); background: #f2f2f2; }
+.dfa-sim__cell--head { border-color: var(--dfa-on); background: var(--dfa-on-bg); font-weight: 700; }
+.dfa-sim__cell--empty { color: var(--dfa-muted); border-style: dashed; }
+
+.dfa-sim__trace { margin-top: 8px; font-size: 14px; }
+.dfa-sim__trace-arrow { color: var(--dfa-muted); font-family: monospace; }
+.dfa-sim__status { margin-top: 6px; font-weight: 600; }
+.dfa-sim__status--accept { color: var(--dfa-ok); }
+.dfa-sim__status--reject { color: var(--dfa-bad); }

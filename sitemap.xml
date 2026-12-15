@@ -1,87 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-         <loc>https://ccoew-org.github.io/ToC/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit0/building-blocks/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit0/building-blocks/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit0/math-foundations/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit0/math-foundations/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit0/overview/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit0/overview/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit1/dfa/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit1/dfa/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit1/enfa-conversions/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit1/enfa-conversions/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit1/fa-with-output/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit1/fa-with-output/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit1/intro/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit1/intro/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit1/nfa/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit1/nfa/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit2/ardens-theorem/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit2/ardens-theorem/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit2/pumping-lemma/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit2/pumping-lemma/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit2/re-fa-equivalence/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit2/re-fa-equivalence/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit2/regular-expressions/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit2/regular-expressions/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit2/regular-languages/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit2/regular-languages/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit3/ambiguity/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit3/ambiguity/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit3/cfg-derivations/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit3/cfg-derivations/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit3/cfl-properties/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit3/cfl-properties/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit3/chomsky-hierarchy/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit3/chomsky-hierarchy/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit3/grammars-basics/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit3/grammars-basics/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit3/normal-forms/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit3/normal-forms/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
-         <loc>https://ccoew-org.github.io/ToC/unit3/simplification/</loc>
-         <lastmod>2026-03-11</lastmod>
+         <loc>https://ccoew-org.github.io/theory-of-computation/unit3/simplification/</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
 </urlset>
